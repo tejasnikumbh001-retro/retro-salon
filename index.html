@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Retro Salon Radio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="page">
+
+    <header>
+      <div class="logo">RETRO SALON</div>
+      <p>Classic Bollywood • Your Personal Radio</p>
+    </header>
+
+    <section class="music-player" aria-label="YouTube music player">
+
+      <!-- YouTube player -->
+      <div id="youtube-player"></div>
+
+      <!-- Cover -->
+      <button
+        class="music-cover-frame"
+        id="coverButton"
+        type="button"
+      >
+        <div
+          class="music-cover"
+          id="coverDisc"
+        ></div>
+
+        <span class="music-cover-hole"></span>
+      </button>
+
+      <!-- Track information -->
+      <div class="track-block">
+
+        <div
+          class="track-name"
+          id="trackName"
+        >
+          Loading music...
+        </div>
+
+        <p class="station">
+          Credits:
+          <span id="channelName">YouTube</span>
+        </p>
+
+        <div class="progress-row">
+
+          <span id="timeNow">
+            0:00
+          </span>
+
+          <div
+            class="progress"
+            id="progressBar"
+            role="slider"
+            tabindex="0"
+          >
+
+            <div
+              class="progress-fill"
+              id="progressFill"
+            ></div>
+
+          </div>
+
+          <span id="timeTotal">
+            0:00
+          </span>
+
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <div class="player-actions">
+
+        <button
+          class="icon-button"
+          id="prevButton"
+          type="button"
+          aria-label="Previous track"
+        >
+          ⏮
+        </button>
+
+        <button
+          class="icon-button play-button"
+          id="playButton"
+          type="button"
+          aria-label="Play music"
+        >
+          ▶
+        </button>
+
+        <button
+          class="icon-button"
+          id="nextButton"
+          type="button"
+          aria-label="Next track"
+        >
+          ⏭
+        </button>
+
+        <button
+          class="icon-button"
+          id="volumeButton"
+          type="button"
+          aria-label="Mute"
+        >
+          🔊
+        </button>
+
+        <input
+          type="range"
+          id="volumeSlider"
+          min="0"
+          max="100"
+          value="80"
+        >
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================
+       YOUTUBE API
+  ====================================== -->
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+  <!-- Your JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
