@@ -32,7 +32,12 @@ const tracks = [
     id: "W2wcZ2UecJk",
     title: "Khandeshi Song 4",
     channel: "Khandeshi Music"
-  }
+  },
+  {
+  id: "Tv6fY69aQbI",
+  title: "Khandeshi Song 3",
+  channel: "Khandeshi Music"
+}
 ];
 
 let currentTrack = 0;
